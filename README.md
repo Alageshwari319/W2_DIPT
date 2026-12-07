@@ -77,6 +77,8 @@ else:
 
 ## OUTPUT:
 
+<img width="768" height="621" alt="image" src="https://github.com/user-attachments/assets/f9c55cfd-0422-4d45-8632-7d3dcb94eb41" />
+
 
 
 ## RESULT:
